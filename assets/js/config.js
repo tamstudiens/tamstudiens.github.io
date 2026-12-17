@@ -1,0 +1,2 @@
+/* © 2026 TAM Studiens — Tüm hakları saklıdır. All rights reserved. İzinsiz kopyalanması, değiştirilmesi ve yayınlanması yasaktır. */
+window.GV_FIREBASE={apiKey:"AIzaSyBV_WsfIzq9zOvOC4XYsCK3ABdBcVXvElw",authDomain:"tamstudiens.firebaseapp.com",databaseURL:"https://tamstudiens-default-rtdb.europe-west1.firebasedatabase.app",projectId:"tamstudiens",storageBucket:"tamstudiens.firebasestorage.app",messagingSenderId:"1004268976371",appId:"1:1004268976371:web:4b177b1470dcae72729f86"},window.GV_CONFIG={GOOGLE_CLIENT_ID:"",APPLE_CLIENT_ID:"",APPLE_REDIRECT_URI:""};

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<!-- © 2026 TAM Studiens — Tüm hakları saklıdır. All rights reserved. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAM Studiens — Ücretsiz Tarayıcı Oyunları</title>
+<meta name="description" content="TAM Studiens: indirmeden, tarayıcında anında oynanan ücretsiz oyunlar. Yarış, aksiyon, bulmaca, satranç ve daha fazlası.">
+<meta name="theme-color" content="#0b0b17">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎮</text></svg>">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ÜST BAR -->
+<header class="top">
+  <button class="ibtn mob-only" id="mobMenu" aria-label="Menü">☰</button>
+  <div class="brand" onclick="go('#/')"><span class="logo">🎮</span><b>TAM Studiens</b></div>
+  <button class="sbtn" id="openSearch"><span>🔍</span><span data-i="search">Oyun ara…</span><kbd>/</kbd></button>
+  <div class="tr">
+    <button class="ibtn" id="assistBtn" title="Oyun Asistanı" data-it="assistant">🤖</button>
+    <button class="ibtn fr-btn" id="friendsBtn" title="Arkadaşlar" style="display:none">👥<span class="nb" id="frBadge" style="display:none"></span></button>
+    <button class="ibtn" id="lbBtn" title="Skor Tablosu" data-it="leaderboard">🏆</button>
+    <div style="position:relative"><button class="pill" id="langBtn"><span id="langFlag">🇹🇷</span><span class="lbl" id="langName">Türkçe</span><span style="font-size:10px;opacity:.6">▼</span></button></div>
+    <div id="authArea" style="position:relative"></div>
+  </div>
+</header>
+
+<!-- SOL MENÜ: fare üzerine gelince açılır, çıkınca kapanır -->
+<nav class="side" id="side"></nav>
+
+<main id="main"></main>
+
+<!-- TAM EKRAN ARAMA -->
+<div class="sov" id="sov" aria-hidden="true">
+  <div class="edge"></div>
+  <button class="sov-close" id="closeSearch" aria-label="Kapat">✕</button>
+  <div class="sov-in">
+    <div class="sbig"><span>🔍</span><input id="sIn" autocomplete="off" spellcheck="false"></div>
+    <div class="shint" data-i="searchHint"></div>
+    <div id="sBody"></div>
+  </div>
+</div>
+
+<!-- OYUN SAYFASI -->
+<section class="gp" id="gp"><div class="gp-in" id="gpIn"></div></section>
+
+<!-- GİRİŞ / KAYIT -->
+<div class="mo" id="authMo"><div class="md" id="authMd"></div></div>
+<div class="mo" id="profMo"><div class="md wide" id="profMd"></div></div>
+<div class="mo" id="lbMo"><div class="md wide" id="lbMd"></div></div>
+<div class="mo" id="aiMo"><div class="md wide" id="aiMd"></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/lib/firebase-app-compat.js"></script>
+<script src="assets/js/lib/firebase-auth-compat.js"></script>
+<script src="assets/js/lib/firebase-firestore-compat.js"></script>
+<script src="assets/js/lib/firebase-database-compat.js"></script>
+<script src="assets/js/lib/chess.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/hub.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/online.js"></script>
+<script src="assets/js/versus.js"></script>
+</body>
+</html>
