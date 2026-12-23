@@ -1,0 +1,3 @@
+GHOST-WRITER // AXIOM SIZMA
+Tum haklari saklidir. Kodlar ve icerikler izinsiz kopyalanamaz, yeniden yayinlanamaz.
+Ucuncu taraf icerikler (three.js - MIT, yazi tipleri - OFL, arka plan videolari - Pixabay, karakter hareketleri - Mixamo) kendi lisanslarina tabidir.
