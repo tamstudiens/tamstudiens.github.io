@@ -33,7 +33,7 @@ Boşluk|Space|Leertaste|Espacio
 Duraklat|Pause|Pause|Pausa
 Tekrar için dokun ya da Boşluk|Tap or Space to retry|Tippen oder Leertaste: nochmal|Toca o Espacio para repetir
 Tekrar için tıkla ya da Boşluk|Click or Space to retry|Klick oder Leertaste: nochmal|Clic o Espacio para repetir
-Flappy Kuş|Flappy Bird|Flappy Vogel|Pájaro Flappy
+Flappy Bird|Flappy Bird|Flappy Bird|Flappy Bird
 Zıplamak için dokun, tıkla ya da Boşluk|Tap, click or press Space to flap|Tippen, klicken oder Leertaste|Toca, haz clic o Espacio para saltar
 Altın madalya|Gold medal|Goldmedaille|Medalla de oro
 Gümüş madalya|Silver medal|Silbermedaille|Medalla de plata
