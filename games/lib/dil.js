@@ -8,6 +8,8 @@ Skor|Score|Punkte|Puntos
 En iyi:|Best:|Rekord:|Récord:
 En iyi|Best|Rekord|Récord
 Hız|Speed|Tempo|Velocidad
+Başlamak için parmağını kaydır|Swipe to start|Wische zum Starten|Desliza para empezar
+Yılan kaydırdığın yöne döner|The snake turns where you swipe|Die Schlange folgt deinem Wischen|La serpiente gira hacia donde deslizas
 Başlamak için bir yöne bas|Press a direction to start|Drücke eine Richtung zum Start|Pulsa una dirección para empezar
 Ok tuşları / WASD / kaydırma|Arrow keys / WASD / swipe|Pfeiltasten / WASD / Wischen|Flechas / WASD / deslizar
 Boşluk: duraklat|Space: pause|Leertaste: Pause|Espacio: pausa
