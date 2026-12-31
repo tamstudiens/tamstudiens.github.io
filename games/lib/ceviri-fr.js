@@ -1309,5 +1309,20 @@ window.CEV = {
 "Blank": "Vide",
 "2 min, +25 sec per word": "2 min, +25 s par mot",
 "3 min, most words wins": "3 min, le plus de mots gagne",
-"Letter not in this word": "Lettre absente du mot"
+"Letter not in this word": "Lettre absente du mot",
+"Start a new game?": "Commencer une nouvelle partie ?",
+"Your moves in this game will be lost.": "Tes coups dans cette partie seront perdus.",
+"Back to game": "Retour au jeu",
+"Speed bonus": "Bonus de vitesse",
+"Moves": "Coups",
+"End this match?": "Terminer cette partie ?",
+"Changing this starts a new match.": "Le changement lance une nouvelle partie.",
+"Back to match": "Retour à la partie",
+"Change": "Changer",
+"Max level": "Niveau max",
+"Upgrade": "Améliorer",
+"Upgrade / sell: click a tower": "Améliorer / vendre : clique sur une tour",
+"Drag: move the board": "Glisse : déplacer la grille",
+"HANDBRAKE": "FREIN À MAIN",
+"Not a known word, no try used": "Mot inconnu, aucun essai perdu"
 };

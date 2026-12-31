@@ -1309,5 +1309,20 @@ window.CEV = {
 "Blank": "Leer",
 "2 min, +25 sec per word": "2 Min., +25 s pro Wort",
 "3 min, most words wins": "3 Min., die meisten Wörter",
-"Letter not in this word": "Buchstabe nicht im Wort"
+"Letter not in this word": "Buchstabe nicht im Wort",
+"Start a new game?": "Neues Spiel starten?",
+"Your moves in this game will be lost.": "Deine Züge in diesem Spiel gehen verloren.",
+"Back to game": "Zurück zum Spiel",
+"Speed bonus": "Tempobonus",
+"Moves": "Züge",
+"End this match?": "Dieses Spiel beenden?",
+"Changing this starts a new match.": "Eine Änderung startet ein neues Spiel.",
+"Back to match": "Zurück zum Spiel",
+"Change": "Ändern",
+"Max level": "Höchste Stufe",
+"Upgrade": "Verbessern",
+"Upgrade / sell: click a tower": "Verbessern / verkaufen: Turm anklicken",
+"Drag: move the board": "Ziehen: Feld verschieben",
+"HANDBRAKE": "HANDBREMSE",
+"Not a known word, no try used": "Unbekanntes Wort, kein Versuch verbraucht"
 };
