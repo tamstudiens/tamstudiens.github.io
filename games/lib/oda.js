@@ -1,7 +1,7 @@
 /* Arkadaşla oyun odası: 5 haneli kod, kopyala / gönder, kopunca kendiliğinden geri bağlanma.
    const O = Oda('oyun-adı', { basla(sahip), veri(d), kop(), don(), iptal() }); O.ac(); O.yolla(d); O.kapat(); */
 (() => {
-  const T = (a, b) => (window.Kit ? Kit.T(a, b) : a);
+  const T = (a, b) => (typeof Kit !== 'undefined' ? Kit.T(a, b) : typeof FPS !== 'undefined' ? FPS.T(a, b) : a);
   window.Oda = (ad, h) => {
     const ON = 'tamstudiens-' + ad + '-', O = { bagli: false, sahip: false, kod: '' };
     let peer = null, conn = null, el = null, zam = 0, bitZ = 0, ben = '', diger = '', son = 0, canli = false, tekrar = 0;
