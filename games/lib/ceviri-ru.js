@@ -403,7 +403,7 @@ window.CEV = {
 " points": " очков",
 "Waiting for friend…": "Ждём друга…",
 "RACE AGAIN": "ЕЩЁ РАЗ",
-"PLAY AGAIN": "ИГРАТЬ ЕЩЁ",
+"PLAY AGAIN": "ЕЩЁ РАЗ",
 "MENU": "МЕНЮ",
 "words": "слов",
 "No words yet": "Слов пока нет",
@@ -1324,5 +1324,17 @@ window.CEV = {
 "Upgrade / sell: click a tower": "Улучшить / продать: нажми на башню",
 "Drag: move the board": "Тяни: двигать поле",
 "HANDBRAKE": "РУЧНИК",
-"Not a known word, no try used": "Нет такого слова, попытка не потрачена"
+"Not a known word, no try used": "Нет такого слова, попытка не потрачена",
+"WPM": "сл/мин",
+"Drag back and release! A swish is worth +30 and bonus time.": "Потяни назад и отпусти! Чистый бросок даёт +30 и время.",
+"+1 per click": "+1 за клик",
+"New game?": "Новая игра?",
+"This match will be lost.": "Эта партия пропадёт.",
+"Out of chips": "Фишки закончились",
+"Here are 1000 new play chips. They are not real money.": "Держи 1000 новых фишек. Это не настоящие деньги.",
+"Dodge the trains, grab the coins! Orange ramps take you <b>onto the trains</b>.": "Уворачивайся от поездов, собирай монеты! Оранжевые рампы ведут <b>на крыши поездов</b>.",
+"EXTRA TIME": "ДОП. УДАРЫ",
+"Score": "Очки",
+"Best": "Рекорд",
+"Continue": "Дальше"
 };

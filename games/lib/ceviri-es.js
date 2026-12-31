@@ -403,7 +403,7 @@ window.CEV = {
 " points": " puntos",
 "Waiting for friend…": "Esperando al amigo…",
 "RACE AGAIN": "OTRA CARRERA",
-"PLAY AGAIN": "JUGAR OTRA VEZ",
+"PLAY AGAIN": "OTRA VEZ",
 "MENU": "MENÚ",
 "words": "palabras",
 "No words yet": "Aún no hay palabras",
@@ -1324,5 +1324,17 @@ window.CEV = {
 "Upgrade / sell: click a tower": "Mejorar / vender: clic en una torre",
 "Drag: move the board": "Arrastra: mover el tablero",
 "HANDBRAKE": "FRENO DE MANO",
-"Not a known word, no try used": "Palabra desconocida, no gastas intento"
+"Not a known word, no try used": "Palabra desconocida, no gastas intento",
+"WPM": "PPM",
+"Drag back and release! A swish is worth +30 and bonus time.": "¡Arrastra y suelta! Un tiro limpio vale +30 y tiempo extra.",
+"+1 per click": "+1 por clic",
+"New game?": "¿Nueva partida?",
+"This match will be lost.": "Se perderá esta partida.",
+"Out of chips": "Sin fichas",
+"Here are 1000 new play chips. They are not real money.": "Aquí tienes 1000 fichas nuevas. No son dinero real.",
+"Dodge the trains, grab the coins! Orange ramps take you <b>onto the trains</b>.": "¡Esquiva los trenes y coge monedas! Las rampas naranjas te suben <b>a los trenes</b>.",
+"EXTRA TIME": "PRÓRROGA",
+"Score": "Puntos",
+"Best": "Récord",
+"Continue": "Continuar"
 };

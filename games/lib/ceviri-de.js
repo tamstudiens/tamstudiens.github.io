@@ -1324,5 +1324,17 @@ window.CEV = {
 "Upgrade / sell: click a tower": "Verbessern / verkaufen: Turm anklicken",
 "Drag: move the board": "Ziehen: Feld verschieben",
 "HANDBRAKE": "HANDBREMSE",
-"Not a known word, no try used": "Unbekanntes Wort, kein Versuch verbraucht"
+"Not a known word, no try used": "Unbekanntes Wort, kein Versuch verbraucht",
+"WPM": "WPM",
+"Drag back and release! A swish is worth +30 and bonus time.": "Zurückziehen und loslassen! Ein Swish bringt +30 und Bonuszeit.",
+"+1 per click": "+1 pro Klick",
+"New game?": "Neues Spiel?",
+"This match will be lost.": "Diese Partie geht verloren.",
+"Out of chips": "Keine Chips mehr",
+"Here are 1000 new play chips. They are not real money.": "Hier sind 1000 neue Spielchips. Sie sind kein echtes Geld.",
+"Dodge the trains, grab the coins! Orange ramps take you <b>onto the trains</b>.": "Weiche den Zügen aus und sammle Münzen! Orange Rampen führen <b>auf die Züge</b>.",
+"EXTRA TIME": "VERLÄNGERUNG",
+"Score": "Punkte",
+"Best": "Rekord",
+"Continue": "Weiter"
 };
