@@ -1306,5 +1306,8 @@ window.CEV = {
 "choose block": "Block wählen",
 "ROLL!": "LOS!",
 "FINISH!": "SCHLUSS!",
-"Blank": "Leer"
+"Blank": "Leer",
+"2 min, +25 sec per word": "2 Min., +25 s pro Wort",
+"3 min, most words wins": "3 Min., die meisten Wörter",
+"Letter not in this word": "Buchstabe nicht im Wort"
 };

@@ -660,7 +660,7 @@ window.CEV = {
 "BULLSEYE! +1 ARROW": "В ЦЕНТР! +1 СТРЕЛА",
 "Out of arrows · Stage ": "Стрелы кончились · Этап ",
 "Which one will you play?": "Во что играем?",
-"CLASSIC OKEY": "КЛАССИЧЕСКИЙ ОКЕЙ",
+"CLASSIC OKEY": "ОБЫЧНЫЙ ОКЕЙ",
 "Arrange 14 tiles and finish first": "Собери 14 фишек и закончи первым",
 "OKEY 101": "ОКЕЙ 101",
 "Reach 101, open, add and finish": "Набери 101, откройся, добавляй и закончи",
@@ -1242,7 +1242,7 @@ window.CEV = {
 "RELOAD": "ЗАРЯД",
 "WEAPON": "ОРУЖИЕ",
 "AIM": "ПРИЦЕЛ",
-"LEAN": "НАКЛОН",
+"LEAN": "БОКОМ",
 "NADE": "ГРАНАТА",
 "BUY": "КУПИТЬ",
 "DEFUSE": "РАЗМИН.",
@@ -1306,5 +1306,8 @@ window.CEV = {
 "choose block": "выбрать блок",
 "ROLL!": "ПОКАТИЛИ!",
 "FINISH!": "ЗАКОНЧИТЬ!",
-"Blank": "Пустая"
+"Blank": "Пустая",
+"2 min, +25 sec per word": "2 мин, +25 с за слово",
+"3 min, most words wins": "3 мин, у кого больше слов",
+"Letter not in this word": "Буквы нет в слове"
 };
